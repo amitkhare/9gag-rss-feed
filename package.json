@@ -1,0 +1,16 @@
+{
+  "name": "9gag-rss-feed",
+  "version": "1.0.0",
+  "description": "A Cloudflare Worker that generates RSS feeds from 9GAG posts",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["cloudflare", "workers", "rss", "9gag", "feed"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

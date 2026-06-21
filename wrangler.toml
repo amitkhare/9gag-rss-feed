@@ -1,0 +1,8 @@
+name = "9gag-rss-feed"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+FEED_TITLE = "9GAG Hot Posts"
+FEED_DESCRIPTION = "Latest hot posts from 9GAG"
+FEED_URL = "https://9gag.com"
